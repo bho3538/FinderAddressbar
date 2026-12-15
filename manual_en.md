@@ -12,7 +12,8 @@ When you first launch the application, you’ll need to grant the following perm
 After granting each permission in **System Settings**, click **Refresh**.
 
 - **Accessibility Permission**  
-  Required for the app to retrieve the current path from Finder.
+  Required for the app to retrieve the current path from Finder.\
+  On macOS 27.3 or later, follow [this guide](acc_mac273.md) to grant the permission.
 
 - **Automation Permission**  
   Required for the app to move Finder to the path you entered.
