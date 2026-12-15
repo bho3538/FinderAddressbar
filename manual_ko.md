@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/fd2c3bac-78c7-418c-9ffd-6ea2cb6b4cb5
 
 * 접근성 권한\
   프로그램이 Finder 의 현재 경로를 취득하기 위해 필요한 권한입니다.\
-  macOS 27.3 이상에서는 [이 문서](manual_macos27_ko.md) 를 따라 권한을 부여하십시오.
+  macOS 27.3 이상에서는 [이 문서](acc_mac273_ko.md) 를 따라 권한을 부여하십시오.
   
 * 자동화 권한\
   프로그램이 사용자가 입력한 경로로 Finder 를 이동하기 위해 필요한 권한입니다.
